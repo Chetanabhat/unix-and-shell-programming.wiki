@@ -9,6 +9,7 @@ List information about the FILEs (the current directory by default). Sort entrie
 
 --hide=PATTERN
  	do not list implied entries matching shell PATTERN (overridden by -a or -A)
+![screenshot dir -hide](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20-hide.PNG)
 
 -i, --inode
  	with -l, print the index number of each file
