@@ -21,3 +21,4 @@ List information about the FILEs (the current directory by default). Sort entrie
 ![screen short of dir -k](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20command.PNG)
 
 -l	use a long listing format
+![screenshot of dir -l](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20-l%20new.PNG)
