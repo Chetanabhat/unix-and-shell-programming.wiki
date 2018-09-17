@@ -1,11 +1,13 @@
-UNIX AND SHELL PROGRAMMING
+**# UNIX AND SHELL PROGRAMMING**
 
-COMMAND NAME:
+# COMMAND NAME:
 dir - list directory contents
 SYNOPSIS
 dir [OPTION]... [FILE]...
 DESCRIPTION
 List information about the FILEs (the current directory by default). Sort entries alphabetically if none of -cftuvSUX nor --sort.
+
+OPTIONS:
 
 --hide=PATTERN
  	do not list implied entries matching shell PATTERN (overridden by -a or -A)
