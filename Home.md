@@ -1,6 +1,6 @@
-**# UNIX AND SHELL PROGRAMMING**
+# **# UNIX AND SHELL PROGRAMMING**
 
-# COMMAND NAME:
+### # COMMAND NAME:
 dir - list directory contents
 SYNOPSIS
 dir [OPTION]... [FILE]...
