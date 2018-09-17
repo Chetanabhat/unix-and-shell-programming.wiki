@@ -12,6 +12,7 @@ List information about the FILEs (the current directory by default). Sort entrie
 
 -i, --inode
  	with -l, print the index number of each file
+![SCREENSHOT OF DIR -i](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20-i.PNG)
 
 -I, --ignore=PATTERN
  	do not list implied entries matching shell PATTERN
