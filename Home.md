@@ -19,7 +19,7 @@ OPTIONS:
 
 -I, --ignore=PATTERN
  	do not list implied entries matching shell PATTERN
-![screenshot of dir -l](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20-L.PNG)
+![screenshot dir -I](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20-I%20latest.PNG)
 -k	like --block-size=1K
 ![screen short of dir -k](https://github.com/Chetanabhat/unix-and-shell-programming/blob/master/dir%20command.PNG)
 
